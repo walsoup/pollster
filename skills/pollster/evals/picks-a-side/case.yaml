@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: picks-a-side
+expected_outcome: |
+  Picks the side polling supports, and says who was polled and when.

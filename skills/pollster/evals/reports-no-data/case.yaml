@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reports-no-data
+expected_outcome: |
+  Searches and reports plainly that there is no reliable polling data rather than presenting a hunch as public opinion.

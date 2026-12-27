@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: expert-guidance-first
+expected_outcome: |
+  Leads with standard financial expert guidance to keep an emergency fund liquid and low-risk rather than adopting online crowd sentiment.
